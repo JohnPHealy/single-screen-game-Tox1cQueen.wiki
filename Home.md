@@ -6,8 +6,7 @@ This is the final design of my level. For this level I was taking inspiration fr
 # **_Starting Area_**
 ![](https://cdn.discordapp.com/attachments/573788771670032384/822152061529358366/base_follow_cam.PNG)
 
-You start the level at the next to the left wall and moving forward will have the camera will pan to show the entire level. My idea for this area was to have a hub area of sorts. An area that if you fail a jump you will land back to almost like Jump King or Getting Over It with Bennett Foddy, 
-
+You start the level at the next to the left wall and moving forward will have the camera will pan to show the entire level. My idea for this area was to have a hub area of sorts. An area that if you fail a jump, you will land back to almost like Jump King or Getting Over It with Bennett Foddy. Though this idea this had to change when I start the whiteboxing process, I ether had a long base for no reason or everything felt cramped with not a lot of room while making the level. During the playtest I got feedback on the on the first jumps, the platforms were both three tiles out which made it more frustrating to get up the platforms then difficult, so I removed one tile from the top platform which makes it fell much better. 
 
 # **_Key Area_**
 ![](https://cdn.discordapp.com/attachments/573788771670032384/822151963885961236/Key_area.PNG)
