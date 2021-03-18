@@ -11,10 +11,14 @@ You start the level at the next to the left wall and moving forward will have th
 # **_Key Area_**
 ![](https://cdn.discordapp.com/attachments/573788771670032384/822151963885961236/Key_area.PNG)
 
+The path splits slightly after the starting area so the player can get the key that they will for the door at the end of the level. This section is easy but if you are going fast can be deservingly difficult with the water elevator messing you up sometimes since you can jump in it. I wanted to implement that when you picked you the key that it would come up on the top left-hand corner of the screen like an inventory, but I could not figure out how to get the image of the key to come onto the U.I. once you picked it up. 
 
 # **_Air Jump Area_**
 ![](https://cdn.discordapp.com/attachments/573788771670032384/822152077739819018/air_jump_camra.PNG)
 
 
+
 # **_Final Area_**
 ![](https://cdn.discordapp.com/attachments/573788771670032384/822152045623902208/final_area.PNG)
+
+
