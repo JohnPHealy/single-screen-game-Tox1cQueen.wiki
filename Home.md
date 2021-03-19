@@ -1,3 +1,4 @@
+# **_Overview_**
 ![](https://cdn.discordapp.com/attachments/573788771670032384/822151983896723547/full_Image.PNG)
 
 This is the final design of my level. For this level I was taking inspiration from Celest level design with the small areas with tight platforming. Though they can use their in-depth mechanics to improve this experience, something I could not do so I had to figure out how I would design the level with the feel of Celest.  The level is broken into four different areas. The starting area, the key area, the air jump and the final area.
@@ -35,3 +36,5 @@ The player and tiles are from [Kenny](https://www.kenney.nl/assets/abstract-plat
 The first time when the camera goes to show the full level it gets stuck on bounders for the camera change at the air jump section, but if you leave and enter it again it will show the hole level.
 
 Sometimes at the slide, the player is pushed into the tiles but most times you can jump out of it most times and if not you can respawn.
+
+If you have it as a full window and have maximize on play then the menu looks a little weird.
